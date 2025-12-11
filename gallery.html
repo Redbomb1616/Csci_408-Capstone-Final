@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <h1>Petrolhead Gallery</h1>
+    <p>Explore some of the most iconic and high-performance cars!</p>
+</section>
+
+<section class="gallery">
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/2023_911_GT3RS_Monterey_Show_Car_039_.jpg') }}" alt="Porsche 911 GT3RS">
+        <div class="card-info">
+            <h3>Porsche 911 GT3RS (2023)</h3>
+            <p>Track-focused high-performance sports car combining precision handling with 520 horsepower naturally aspirated engine.</p>
+        </div>
+    </div>
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/2020-ford-mustang_100721949_m.jpg') }}" alt="Ford Mustang Shelby GT500">
+        <div class="card-info">
+            <h3>Ford Mustang Shelby GT500 (2021)</h3>
+            <p>High-performance American muscle car with 760 horsepower and track-ready handling.</p>
+        </div>
+    </div>
+
+    </div>
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/maxresdefault.jpg') }}" alt="Chevrolet Corvette">
+        <div class="card-info">
+            <h3>Lamborghini Aventador SVJ (2022)</h3>
+            <p>Extreme Italian supercar with 770 horsepower, advanced aerodynamics, and breathtaking performance.</p>
+        </div>
+    </div>
+
+    </div>
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/001-Hennessey-Venom-F5-CoTA-Record.jpg') }}" alt="Chevrolet Corvette">
+        <div class="card-info">
+            <h3>Hennessey Venom F5 (2024)</h3>
+            <p>Hypercar capable of doing 300+ mph, featuring a 1817-horsepower twin-turbo V8 and cutting-edge aerodynamics.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/Screen-Shot-2024-06-10-at-6.04.51-PM.jpg') }}" alt="Chevrolet Corvette">
+        <div class="card-info">
+            <h3>Keonigsegg Jesko (2023)</h3>
+            <p>Ultra-high-performance hypercar with up to 1600 horsepower, advanced aerodynamics, and world-class speed and handling.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+

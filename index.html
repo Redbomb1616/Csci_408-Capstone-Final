@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Welcome Section -->
+<section class="welcome">
+  <h1>Welcome to Petrolhead</h1>
+  <p>The ultimate community for car enthusiasts and petrolheads worldwide.</p>
+</section>
+
+<!-- Car Pictures / Hero Gallery -->
+<section class="hero-images">
+  <img src="{{ url_for('static', filename='images/2023_911_GT3RS_Monterey_Show_Car_039_.jpg') }}" alt="Porsche 911 GT3RS">
+  <img src="{{ url_for('static', filename='images/Screen-Shot-2024-06-10-at-6.04.51-PM.jpg') }}" alt="Pur Sport">
+  <img src="{{ url_for('static', filename='images/maxresdefault.jpg') }}" alt="Maxres Car">
+</section>
+
+
+
+<!-- About Section -->
+<section class="about">
+  <h2>About Petrolhead</h2>
+  <p>Explore the latest in automotive news, car galleries, and connect with fellow enthusiasts. From classic muscle cars to modern supercars, Petrolhead is your destination for everything automotive.</p>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+  <h2>Features</h2>
+  <ul>
+    <li><a href="{{ url_for('gallery') }}">Car Gallery</a> – Browse a collection of amazing cars.</li>
+    <li><a href="{{ url_for('feedback') }}">Feedback</a> – Share your thoughts and join the community discussion.</li>
+    <li>Interactive VIN Scanner (coming soon!) – Decode car VINs easily.</li>
+  </ul>
+</section>
+{% endblock %}

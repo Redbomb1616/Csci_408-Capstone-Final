@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Feedback – Petrolhead{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="page-title">Community Feedback</h1>
+    <p class="subtitle">Share your thoughts with the Petrolhead community!</p>
+
+    <!-- Feedback Form -->
+    <form method="POST" action="{{ url_for('feedback') }}" class="feedback-form">
+        {{ form.hidden_tag() }}
+        <div class="form-group">
+            {{ form.name.label }}<br>
+            {{ form.name(class="form-input") }}
+            {% for error in form.name.errors %}
+                <p class="error">{{ error }}</p>
+            {% endfor %}
+        </div>
+
+        <div class="form-group">
+            {{ form.message.label }}<br>
+            {{ form.message(class="form-input") }}
+            {% for error in form.message.errors %}
+                <p class="error">{{ error }}</p>
+            {% endfor %}
+        </div>
+
+        {{ form.submit(class="submit-button") }}
+    </form>
+
+    <hr class="divider">
+
+    <!-- Display Feedback -->
+    <h2 class="section-title">What People Are Saying</h2>
+
+    {% if feedback_list %}
+        <ul class="feedback-list">
+            {% for item in feedback_list %}
+                <li class="feedback-item">
+                    <strong>{{ item.name | e }}</strong><br>
+                    <span>{{ item.message | e }}</span>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p class="no-feedback">No feedback yet — be the first to share!</p>
+    {% endif %}
+</div>
+{% endblock %}
+
